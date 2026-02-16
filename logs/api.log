@@ -1,0 +1,4 @@
+2026-02-16 14:56:09,626 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-16 14:56:10,752 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-16 14:56:17,328 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-16 14:56:17,331 - src.api.routes.chat - INFO - Chat request successful: intent=prediction, session=single
